@@ -11,6 +11,7 @@ You can find more info about me on my [professional portfolio](https://robertozu
 - 🔧 Managing a Proxmox server for my (private) Minecraft server and other services
 - 🖥️ Tweaking my homelab setup and breaking/fixing Docker containers
 - 🎮 Trying out game development with Godot and Unity
+- 🦀 Experimenting with agentic AI and openclaw
 - ⌨️ Failing to master vim
 
 ### 🛠️ My skills
