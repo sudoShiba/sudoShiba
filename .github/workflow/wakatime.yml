@@ -1,0 +1,17 @@
+name: WakaTime Stats
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+jobs:
+  update-readme:
+    name: Update README with WakaTime stats
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: athul/wakatime-readme@master
+        with:
+          WAKATIME_API_URL: "https://waka.robertozunica.dev/api/v1"
+          USERNAME: "shiba"
