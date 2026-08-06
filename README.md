@@ -20,5 +20,3 @@ You can find more info about me on my [professional portfolio](https://robertozu
 
 
 ## 📊 Some stats
-<!--START_SECTION:wakatime-->
-<!--END_SECTION:wakatime-->
