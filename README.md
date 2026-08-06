@@ -20,3 +20,4 @@ You can find more info about me on my [professional portfolio](https://robertozu
 
 
 ## 📊 Some stats
+![Metrics](/github-metrics.svg)
