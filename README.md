@@ -22,5 +22,4 @@ You can find more info about me on my [professional portfolio](https://robertozu
 ## 📊 Some stats
 <p align="center">
   <img src="https://wakatime.com/share/@sudoShiba/5cc6cf21-c283-49e3-a5c6-def071b25344.svg" alt="WakaTime Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api?username=sudoShiba&show_icons=true&theme=radical" alt="GitHub Stats" width="48%" />
 </p>
