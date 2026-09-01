@@ -20,4 +20,4 @@ You can find more info about me on my [professional portfolio](https://robertozu
 
 
 ## 📊 Some stats
-![Metrics](/github-metrics.svg)
+![WakaTime Stats](https://wakatime.com/share/@sudoShiba/d9612116-05a2-4f9b-bb44-9957db45e8a6.svg)
