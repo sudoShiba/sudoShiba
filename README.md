@@ -2,7 +2,7 @@
 
 I'm Roberto, I also go under the alias Shiba or sudoShiba.
 
-You can find more info about me on my [professional portfolio](https://robertozunica.dev), my [hobby site](https://shiba.house) or my [LinkedIn](https://t.shiba.house/r/linkedin).
+You can find more info about me on my [professional portfolio](https://robertozunica.dev), my [professional site](https://shiba.house) or my [LinkedIn](https://t.shiba.house/r/linkedin).
 
 ### 🚀 What I'm up to
 - 🎓 Pursuing my Bachelor's in Computer Science at KU Leuven
