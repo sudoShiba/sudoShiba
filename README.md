@@ -15,7 +15,7 @@ You can find more info about me on my [professional portfolio](https://robertozu
 - ⌨️ Failing to master vim
 
 ### 🛠️ My skills
-- 🌐 Full-stack Web Development: Building modern web apps with TypeScript and React
+- 🌐 Full-stack Web & App Development: Building modern web apps with TypeScript, React and React Native
 - ⚙️ Backend & Systems: Software development using Python, Java, Go, C and SQL databases
 
 
